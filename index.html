@@ -3,9 +3,86 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
     <title>Sign-up Form</title>
 </head>
-<body>
-    
+<body class="container">
+    <aside class="backdrop">
+        <div class="title">
+            <div class="icon">
+                <!-- Rocket by humbleicons
+                Source: https://www.svgrepo.com/svg/470884/rocket/
+                License: MIT — https://www.svgrepo.com/page/licensing/#MIT
+                Author/source link: https://github.com/zraly/humbleicons
+                Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools  -->
+                <svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" id="svgrepo-470884">
+                <path stroke="#E7E7E7" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" d="m15 14 2.045-1.533C19.469 10.648 20.542 6.98 20 4c-2.981-.542-6.649.531-8.467 2.955L10 9m5 5-3.5 2.5-4-4L10 9m5 5v2.667a4 4 0 0 1-.8 2.4l-.7.933-1-1M10 9H7.333a4 4 0 0 0-2.4.8L4 10.5l1 1M8.5 18 5 19l1.166-3.5m9.334-6a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/>
+                </symbol></svg>
+                <svg aria-hidden="true"><use href="#svgrepo-470884" /></svg>
+            </div>
+            <h1>Stratos</h1>
+        </div>
+        <p class="credit">Image by 
+            <a href="https://unsplash.com/@unstable_affliction" target="_blank" rel="noopener noreferrer">
+                Ivan Bandura 
+            </a>
+            on 
+            <a href="https://unsplash.com/photos/blue-sea-water-2FEE6BR343k" target="_blank" rel="noopener noreferrer">
+                Unsplash
+            </a>
+        </p>
+    </aside>
+    <main>
+        <header>
+            <h2>This is not a real online service! However, if it were one, this would be a pretty cool sign-up page. So come on, sign up.
+            <br><br>
+            You <em>know</em> you want to.
+            </h2>
+        </header>
+
+        <form action="" method="post">
+            <fieldset>
+                <legend>Let's do this!</legend>
+                <div class="form-row">
+                    <p>
+                        <label for="first-name">FIRST NAME</label>
+                        <input type="text" id="first-name" name="firstName">
+                    </p>
+                    <p>
+                        <label for="last-name">LAST NAME</label>
+                        <input type="text" id="last-name" name="lastName">
+                    </p>
+                </div>
+                <div class="form-row">
+                    <p>
+                        <label for="email">EMAIL</label>
+                        <input type="email" id="email" name="email">
+                    </p>
+                    <p>
+                        <label for="phone-number">PHONE NUMBER</label>
+                        <input type="tel" id="phone-number" name="phoneNum">
+                    </p>
+                </div>
+                <div class="form-row">
+                    <p>
+                        <label for="password">PASSWORD</label>
+                        <input type="password" id="password" name="password">
+                    </p>
+                    <p>
+                        <label for="confirm-password">CONFIRM PASSWORD</label>
+                        <input type="password" id="confirm-password" name="confirmPassword">
+                    </p>
+                </div>
+            </fieldset>
+            <button type="submit">Create Account</button>
+        </form>
+        <p>Already have an account? <a href="" class="">Log in</a></p>
+        <footer>
+            <p>© 2026 Neutronjump. All rights reserved. </p>
+            <a href="https://github.com/neutronjump">
+                <img class="github-icon" src="assets/GitHub_Invertocat_Black.svg" alt="GitHub Icon">
+            </a>
+        </footer>
+    </main>
 </body>
 </html>
