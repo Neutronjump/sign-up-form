@@ -103,7 +103,7 @@ main {
 }
 /* Header Styling */
 header {
-    padding: 5vh, 10vh, 5vh, var(--base-left-padding);
+    padding: 5vh 10vh 5vh var(--base-left-padding);
 
 }
 
@@ -137,12 +137,23 @@ input {
     width: clamp(10vw, 25vw, 30vw)
 }
 
+input:focus {
+    border: 1px solid #ff00;
+    outline: 2px solid #00b1b1;
+    box-shadow: #a8a8a8 0.2em 0.2em 0.3em;
+
+}
+
+input:user-invalid {
+    outline: 2px solid #ff0000
+}
+
 fieldset {
     border: none;
     background-color: #ffffff;
     box-shadow: #a8a8a8 0em 0.3em 0.5em;
 
-    padding: 0 0 2rem var(--base-left-padding);
+    padding: 0 1rem 2rem var(--base-left-padding);
     margin: 0;
     
     display: flex;
@@ -150,8 +161,16 @@ fieldset {
 }
 
 legend {
+    position: relative; 
     float:left;
     font-size: 1.4rem;
     font-weight: 500;
-    padding: 1rem 0;
+    padding: 1rem 0 0 0;
+}
+
+legend + p {
+    font-size:0.7rem;
+    font-weight: 500;
+    color: #2f2f2f;    
+    padding: 0.3rem 0;
 }
