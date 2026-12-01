@@ -216,3 +216,34 @@ form + p {
     color: #087586;
 }
 
+/* Footer Styling */
+footer {
+    display: flex;
+    position: absolute;
+    bottom: 0.5vh;
+    right: 0.5vw;
+    
+    align-items: center;
+    justify-content: flex-end;
+    gap: 1em;
+
+    height: 1.2rem;
+    width: 65vw;
+    font-weight: 500;
+}
+
+.github-icon {
+    width: 1.3rem;
+    height: auto;
+    transition: 0.5s;
+}
+
+.github-icon:hover {
+    transform: translateY(-8px);
+    transition: 0.3s;
+}
+
+.github-icon:active {
+    transform:scale(1);
+    transition: 0.1s;
+}
