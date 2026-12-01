@@ -1,11 +1,14 @@
-@import url('https://fonts.googleapis.com/css2?family=Danfo&family=Roboto:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Danfo&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
+:root {
+    --base-left-padding: 2rem;
+}
 /* General Styling/Resets */
 a {
     text-decoration: none;
 }
 
-h1 {
+h1, p {
     margin: 0px;
     padding: 0px;
 }
@@ -13,6 +16,7 @@ h1 {
 html, body {
     font-family: "Roboto", Arial, Helvetica, sans-serif;
     margin: 0px;
+    color: #1f2937;
     display: flex;
     overscroll-behavior: none;
 }
@@ -91,4 +95,58 @@ html, body {
 .credit a:hover {
     text-decoration: none;
 }
+/* End of Backdrop */
 
+/* Main Styling */
+main {
+    background-color: #f9fafb
+}
+
+/* Form Styling */
+.form-row {
+    display: flex;
+    gap: 5vw;
+}
+
+.form-row:nth-of-type(even) {
+    margin: 1.5rem 0;
+}
+
+.form-row p {
+    display: flex;
+    flex-flow: column nowrap;
+}
+
+label {
+    font-size: 0.7em;
+    font-weight: 600;
+    color: #2f2f2f;
+    letter-spacing: 0.1em;
+}
+
+input {
+    border: 1px solid #E5E7EB;
+    border-radius: 3px;
+    margin: 2px -2px;
+    padding: 3px;
+    width: clamp(10vw, 25vw, 30vw)
+}
+
+fieldset {
+    border: none;
+    background-color: #ffffff;
+    box-shadow: #a8a8a8 0em 0.3em 0.5em;
+
+    padding: 0 0 2rem var(--base-left-padding);
+    margin: 0;
+    
+    display: flex;
+    flex-flow: column nowrap;
+}
+
+legend {
+    float:left;
+    font-size: 1.4rem;
+    font-weight: 500;
+    padding: 1rem 0;
+}
