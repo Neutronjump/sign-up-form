@@ -2,6 +2,7 @@
 
 :root {
     --base-left-padding: 2rem;
+    --base-left-margin: 2rem;
 }
 /* General Styling/Resets */
 a {
@@ -174,3 +175,32 @@ legend + p {
     color: #2f2f2f;    
     padding: 0.3rem 0;
 }
+
+form button {
+    background-color: #0b4f58;
+    color: #fff;
+    box-shadow: #a8a8a8 0.1em 0.1em 0.3em;
+
+    font-family: inherit;
+    font-weight: 500;
+
+    padding: 1rem 3.5rem;
+    margin: 1.5rem 0 1rem var(--base-left-margin);
+
+    border: none;
+    border-radius: 8px;
+
+    transition: 0.2s;
+}
+
+form button:hover {
+    background-color: #09434b;
+}
+
+form button:active {
+    background-color: #063238;
+    transform:scale(99%);
+    transition: 0.2s
+}
+
+
